@@ -1,0 +1,15 @@
+# Mix
+/_build/
+/deps/
+/.elixir_ls/
+
+# Assets cache
+/priv/static/cache_manifest.json
+
+# Erlang/Elixir
+erl_crash.dump
+*.ez
+
+# dotenv
+.env
+

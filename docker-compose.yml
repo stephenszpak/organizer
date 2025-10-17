@@ -1,0 +1,46 @@
+version: "3.9"
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: work_os_dev
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+  web:
+    build: .
+    environment:
+      DATABASE_URL: ecto://postgres:postgres@db:5432/work_os_dev
+      SECRET_KEY_BASE: ${SECRET_KEY_BASE}
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+      AI_MODEL_CHAT: ${AI_MODEL_CHAT}
+      AI_MODEL_EMBED: ${AI_MODEL_EMBED}
+      EMBEDDING_DIM: ${EMBEDDING_DIM}
+      LOCAL_ONLY: ${LOCAL_ONLY}
+      PHX_HOST: localhost
+      PORT: 4000
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "4000:4000"
+    healthcheck:
+      test: ["CMD", "/app/bin/work_os", "pid"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+  migrations:
+    image: ${COMPOSE_PROJECT_NAME:-work_os}_web
+    command: ["/app/bin/work_os", "eval", "WorkOS.Release.migrate()"]
+    environment:
+      DATABASE_URL: ecto://postgres:postgres@db:5432/work_os_dev
+    depends_on:
+      db:
+        condition: service_healthy
+

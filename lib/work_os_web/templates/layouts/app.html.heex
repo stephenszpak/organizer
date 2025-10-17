@@ -1,0 +1,22 @@
+<div class="flex">
+  <div class="flex-1 min-h-screen">
+    <header class="border-b p-3 flex items-center justify-between">
+      <div class="flex items-center space-x-2">
+        <span class="font-bold">Work OS</span>
+        <nav class="ml-4">
+          <.nav_link href="/plan">Plan</.nav_link>
+          <.nav_link href="/focus">Focus</.nav_link>
+          <.nav_link href="/tasks">Tasks</.nav_link>
+          <.nav_link href="/strategy">Strategy</.nav_link>
+          <.nav_link href="/ai">AI</.nav_link>
+          <.nav_link href="/insights">Insights</.nav_link>
+        </nav>
+      </div>
+      <div id="kb-shortcuts" class="text-xs text-gray-500">g p | g f | g t | g s | g a | g i</div>
+    </header>
+    <main class="p-4">
+      <%= @inner_content %>
+    </main>
+  </div>
+  <WorkOSWeb.Components.AssistantPanel.panel open={true} logs={@assistant_logs || []}/>
+</div>

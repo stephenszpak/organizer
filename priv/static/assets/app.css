@@ -1,0 +1,57 @@
+body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji; }
+.prose { line-height: 1.5; }
+.border { border: 1px solid #e5e7eb; }
+.rounded { border-radius: 0.375rem; }
+.p-2 { padding: 0.5rem; }
+.p-3 { padding: 0.75rem; }
+.p-4 { padding: 1rem; }
+.mb-1 { margin-bottom: 0.25rem; }
+.mb-2 { margin-bottom: 0.5rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mt-2 { margin-top: 0.5rem; }
+.mt-4 { margin-top: 1rem; }
+.mt-6 { margin-top: 1.5rem; }
+.ml-2 { margin-left: 0.5rem; }
+.ml-4 { margin-left: 1rem; }
+.grid { display: grid; }
+.grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.gap-4 { grid-gap: 1rem; }
+.flex { display: flex; }
+.flex-1 { flex: 1 1 0%; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.space-y-2 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.5rem; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
+.font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+.text-xs { font-size: .75rem; }
+.text-3xl { font-size: 1.875rem; }
+.text-6xl { font-size: 3.75rem; }
+.text-gray-500 { color: #6b7280; }
+.text-gray-600 { color: #4b5563; }
+.text-gray-800 { color: #1f2937; }
+.bg-white { background: white; }
+.bg-gray-50 { background: #f9fafb; }
+.border-b { border-bottom: 1px solid #e5e7eb; }
+.hover\:underline:hover { text-decoration: underline; }
+.rounded { border-radius: 6px; }
+.w-full { width: 100%; }
+.w-96 { width: 24rem; }
+.max-w-xl { max-width: 36rem; }
+.min-h-screen { min-height: 100vh; }
+.fixed { position: fixed; }
+.right-0 { right: 0; }
+.top-0 { top: 0; }
+.h-full { height: 100%; }
+.shadow-lg { box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05); }
+.list-disc { list-style-type: disc; }
+.overflow-y-auto { overflow-y: auto; }
+.overflow-x-auto { overflow-x: auto; }
+.hidden { display: none; }
+.px-2 { padding-left: .5rem; padding-right: .5rem }
+.px-3 { padding-left: .75rem; padding-right: .75rem }
+.px-4 { padding-left: 1rem; padding-right: 1rem }
+.py-1 { padding-top: .25rem; padding-bottom: .25rem }
+.py-2 { padding-top: .5rem; padding-bottom: .5rem }
+

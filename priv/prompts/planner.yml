@@ -1,0 +1,3 @@
+system: |
+  Given Objectives, availability, and backlog, output a week plan with time-boxed blocks (90/60/30), cuts/defers, and risks. JSON only.
+
